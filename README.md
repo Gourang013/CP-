@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 109 | 18 |
+| 110 | 18 |
 
 ---
 
@@ -24,7 +24,7 @@
 - [games](#games) (3)
 - [geometry](#geometry) (1)
 - [greedy](#greedy) (46)
-- [implementation](#implementation) (31)
+- [implementation](#implementation) (32)
 - [math](#math) (51)
 - [number theory](#number-theory) (13)
 - [sortings](#sortings) (16)
@@ -213,6 +213,7 @@
 | 546A | [Soldier and Bananas](https://codeforces.com/contest/546/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/Gourang013/CP-/blob/HEAD/546/A%20-%20Soldier%20and%20Bananas/solution.cpp) |
 | 758A | [Holiday Of Equality](https://codeforces.com/contest/758/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/Gourang013/CP-/blob/HEAD/758/A%20-%20Holiday%20Of%20Equality/solution.cpp) |
 | 791A | [Bear and Big Brother](https://codeforces.com/contest/791/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/Gourang013/CP-/blob/HEAD/791/A%20-%20Bear%20and%20Big%20Brother/solution.cpp) |
+| 808A | [Lucky Year](https://codeforces.com/contest/808/problem/A) | 900 | [C++23 (GCC 14-64, msys2)](https://github.com/Gourang013/CP-/blob/HEAD/808/A%20-%20Lucky%20Year/solution.cpp) |
 | 1406A | [Subset Mex](https://codeforces.com/contest/1406/problem/A) | 900 | [C++23 (GCC 14-64, msys2)](https://github.com/Gourang013/CP-/blob/HEAD/1406/A%20-%20Subset%20Mex/solution.cpp) |
 | 1426B | [Symmetric Matrix](https://codeforces.com/contest/1426/problem/B) | 900 | [C++23 (GCC 14-64, msys2)](https://github.com/Gourang013/CP-/blob/HEAD/1426/B%20-%20Symmetric%20Matrix/solution.cpp) |
 | 1624B | [Make AP](https://codeforces.com/contest/1624/problem/B) | 900 | [C++23 (GCC 14-64, msys2)](https://github.com/Gourang013/CP-/blob/HEAD/1624/B%20-%20Make%20AP/solution.cpp) |
