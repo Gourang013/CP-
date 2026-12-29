@@ -6,14 +6,14 @@
 
 | Total Problems | Topics |
 |---|---|
-| 120 | 18 |
+| 121 | 18 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
 - [*special](#special) (1)
-- [Uncategorized](#uncategorized) (5)
+- [Uncategorized](#uncategorized) (6)
 - [binary search](#binary-search) (3)
 - [bitmasks](#bitmasks) (2)
 - [brute force](#brute-force) (24)
@@ -48,6 +48,7 @@
 | 2300B | [Fish Love Bottle](https://codeforces.com/contest/2300/problem/B) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/Gourang013/CP-/blob/HEAD/2300/B%20-%20Fish%20Love%20Bottle/solution.cpp) |
 | 2300C | [Between Neighbors](https://codeforces.com/contest/2300/problem/C) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/Gourang013/CP-/blob/HEAD/2300/C%20-%20Between%20Neighbors/solution.cpp) |
 | 2301A | [Deletion Game](https://codeforces.com/contest/2301/problem/A) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/Gourang013/CP-/blob/HEAD/2301/A%20-%20Deletion%20Game/solution.cpp) |
+| 2301B | [Eating Contest](https://codeforces.com/contest/2301/problem/B) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/Gourang013/CP-/blob/HEAD/2301/B%20-%20Eating%20Contest/solution.cpp) |
 
 ### binary search
 
